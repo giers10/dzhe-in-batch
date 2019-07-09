@@ -1,0 +1,22 @@
+@echo off
+cls
+color f0
+@echo Hallo.
+@echo [1] Anfangen
+@echo [2] Weiter machen
+@echo [3] Beenden
+set startmenu=0
+set /p startmenu=
+
+if $%startmenu%$==$1$ goto BEGINN
+if $%startmenu%$==$2$ goto SAVE
+if $%startmenu%$==$3$ exit
+
+:BEGINN
+@echo "LOS GEHTS"
+@echo "1. Kapitel"
+@echo "2. Kapitel"
+:SAVE
+@echo "3. Kapitel"
+pause
+exit
