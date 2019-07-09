@@ -1,6 +1,5 @@
-
-Џ ist Symbol für "Entscheidung".  
-Interaktive Narravite, deren Handlungsverlauf sich durch Einwirkung des "Spielers" ändert, fallen nach meiner Definition unter den Begriff "Џ" (dzhe).  
+Џ ist in meiner Terminologie Begriff und Symbol für "Entscheidung".  
+Interaktive Narravite, deren Handlungsverlauf sich durch Einwirkung des "Spielers" ändert, fallen für mich unter den Begriff "Џ" (dzhe).  
   
 [...]  
   
