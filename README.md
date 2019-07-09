@@ -1,5 +1,5 @@
 Џ ist in meiner Terminologie Begriff und Symbol für "Entscheidung" (inspiriert von der Black-Mirror-Folge "Bandersnatch").  
-Interaktive Narravite, deren Handlungsverlauf sich durch Einwirkung des "Spielers" ändert, fallen für mich unter den Begriff "Џ" (dzhe).  
+Interaktive Narravite, deren Handlungsverläufe sich durch Einwirkung des "Spielers" ändern, fallen für mich unter den Begriff "Џ" (dzhe).  
   
 [...]  
   
