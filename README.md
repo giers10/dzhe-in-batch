@@ -1,6 +1,9 @@
 
-
-
+Џ ist Symbol für "Entscheidung".  
+Interaktive Narravite, deren Handlungsverlauf sich durch Einwirkung des "Spielers" ändert, fallen nach meiner Definition unter den Begriff "Џ" (dzhe).  
+  
+[...]  
+  
   
 einige commands die immer aufrufbar sind  
 tasche, 
